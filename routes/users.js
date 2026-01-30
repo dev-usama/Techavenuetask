@@ -20,7 +20,7 @@ router.get('/:id', function(req, res, next) {
 
 router.post('/', function(req, res, next) {
   let ID = tasks.length;
-  tasks.push({ID: JSON.parse(req.body)});
+  tasks.push({ID: JSON.stringify(req.body)});
   res.status(201).json({ id: sizeOfTasks });
 });
 
